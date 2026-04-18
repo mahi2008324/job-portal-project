@@ -1,16 +1,123 @@
-# React + Vite
+# Job Portal 💼
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern, responsive job portal application built with React and Vite. Browse, search, and discover job opportunities with an intuitive and fast user interface.
 
-Currently, two official plugins are available:
+## ✨ Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- **Job Search**: Easily search for jobs by keywords and filters
+- **Job Cards**: Clean and organized job listing display
+- **Responsive Design**: Mobile-friendly interface that works on all devices
+- **Fast Performance**: Built with Vite for lightning-fast development and production builds
+- **Modern UI**: Beautiful, user-friendly design
+- **Hot Module Replacement (HMR)**: Instant updates during development
 
-## React Compiler
+## 🛠️ Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Frontend Framework**: React 18
+- **Build Tool**: Vite
+- **Styling**: CSS
+- **Linting**: ESLint
+- **Package Manager**: npm
 
-## Expanding the ESLint configuration
+## 📋 Prerequisites
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- Node.js (v14 or higher)
+- npm or yarn
+
+## 🚀 Getting Started
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/mahi2008324/job-portal-project.git
+cd job-portal
+```
+
+### 2. Install Dependencies
+
+```bash
+npm install
+```
+
+### 3. Run Development Server
+
+```bash
+npm run dev
+```
+
+The application will open at `http://localhost:5173` in your browser.
+
+### 4. Build for Production
+
+```bash
+npm run build
+```
+
+### 5. Preview Production Build
+
+```bash
+npm run preview
+```
+
+## 📁 Project Structure
+
+```
+job-portal/
+├── src/
+│   ├── components/          # Reusable React components
+│   │   ├── JobCard.jsx      # Job card component
+│   │   └── SearchBar.jsx    # Search functionality component
+│   ├── App.jsx              # Main App component
+│   ├── main.jsx             # Entry point
+│   ├── App.css              # App styles
+│   ├── index.css            # Global styles
+│   └── assets/              # Images and other assets
+├── public/                  # Static files
+├── index.html               # HTML template
+├── package.json             # Project dependencies
+├── vite.config.js           # Vite configuration
+├── eslint.config.js         # ESLint configuration
+└── README.md                # This file
+```
+
+## 📚 Available Scripts
+
+- `npm run dev` - Start the development server with HMR
+- `npm run build` - Build the project for production
+- `npm run preview` - Preview the production build locally
+- `npm run lint` - Run ESLint to check code quality
+
+## 🎨 Components
+
+### JobCard
+Displays individual job listings with details like job title, company, and description.
+
+### SearchBar
+Allows users to search and filter jobs by keywords.
+
+## 🤝 Contributing
+
+Contributions are welcome! Feel free to:
+
+1. Fork the repository
+2. Create a feature branch (`git checkout -b feature/amazing-feature`)
+3. Commit your changes (`git commit -m 'Add some amazing feature'`)
+4. Push to the branch (`git push origin feature/amazing-feature`)
+5. Open a Pull Request
+
+## 📄 License
+
+This project is open source and available under the MIT License.
+
+## 👤 Author
+
+**Mahi**
+- GitHub: [@mahi2008324](https://github.com/mahi2008324)
+
+## 📞 Support
+
+For support, please open an issue on the [GitHub repository](https://github.com/mahi2008324/job-portal-project).
+
+---
+
+**Happy job hunting! 🎯**
